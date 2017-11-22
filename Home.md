@@ -1,5 +1,5 @@
-<h1>Información sobre la aplicación</h1>
-<p>
-Esquema del 'flow' de los vídeos de la aplicación
-</p>
-![Esquema de los videos](https://unioviedo-my.sharepoint.com/personal/uo244588_uniovi_es/_layouts/15/guestaccess.aspx?docid=1128093b013d6427c9eba8f0c3fd2859f&authkey=AYll0h3iOQ3cA9LZ9fmLUhc&e=431a05162fd24ea385acc1f722b9e450)
+# Información de la aplicación
+
+## Esquema del flow de los vídeos en la aplicación
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/160150499@N08/37872194854/in/dateposted-public/" title="flowVideos"><img src="https://farm5.staticflickr.com/4576/37872194854_234b843ecd_b.jpg" width="1024" height="781" alt="flowVideos"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
